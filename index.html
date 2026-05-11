@@ -1,77 +1,278 @@
 <!DOCTYPE html>
-<html>
-    <body> 
-<p>
-    nama : dermawan
-</p>
-<p>nim : D0425319</p>
-<P>kelas : B sistem imformasi</P>
-<br>
-<br>
-<p>
-<b>
-    1. topik yang dipilih
-</b>
-</p>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top Up Free Fire</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
 
-<p>Analisis pemasukan uang kas semester</p>
-<p>
-    <b>2. jumlah populasi</b>
+    body {
+      background: #0f172a;
+      color: white;
+    }
 
-</p>
+    header {
+      background: linear-gradient(90deg, #ff7b00, #ff3c00);
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
 
-<p>
-    Populasi dalam penelitian ini adalah seluruh mahasiswa yang membayar uang kas, yaitu 30 orang.
-</p>
-<p>
-    <b>
-        3. Teknik Sampling yang Digunakan
-    </b>
-</p>
+    header h1 {
+      font-size: 32px;
+    }
 
-<p>
-    Teknik sampling yang digunakan adalah sampling jenuh (total sampling), karena semua anggota populasi dijadikan sampel.
-</p>
-<p>
-    <b>
-        4. jumlah sampel
-    </b>
-</p>
-<p>
-    Jumlah sampel = jumlah populasi = 30 mahasiswa.
-</p>
-<p>
-    <b>
-        5. Narasi Deskripsi
-    </b>
-</p>
- <P>
-    Penelitian ini dilakukan untuk menganalisis pemasukan uang kas pada semester 2 dengan melibatkan seluruh mahasiswa sebanyak 30 orang. Berdasarkan data yang diperoleh, sekitar 90% mahasiswa membayar kas sebesar Rp5.000 per minggu, sedangkan 10% lainnya membayar Rp3.000 per minggu.
- </P>
- <p>
-    <br>
-    Dari data tersebut dapat dihitung bahwa:
- </p>
- <p>
-    <br>
-   <ul>- 90% dari 30 mahasiswa = 27 orang membayar Rp5.000
-    <br>
-- 10% dari 30 mahasiswa = 3 orang membayar Rp3.000
- </p></ul>
- <p>
-    Sehingga total pemasukan kas per minggu adalah:
-    <br>
-(27 × 5.000) + (3 × 3.000) = 135.000 + 9.000 = Rp144.000 per minggu
-<br>
-Data ini kemudian digunakan untuk menganalisis kondisi pemasukan kas selama semester 2, sehingga dapat diketahui kestabilan pemasukan dan menjadi bahan evaluasi dalam pengelolaan kas ke depan.
- </p>
-<p>
+    .hero {
+      background: url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop') center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
 
-</p>
+    .hero h2 {
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      border-radius: 10px;
+      font-size: 36px;
+    }
 
-<h1>DOKUMENTASI</h1>
-<img src="WhatsApp Image 2026-04-17 at 21.51.29.jpeg"height="400px">
-<img src="WhatsApp Image 2026-04-17 at 21.51.30.jpeg"height="400px">
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 40px auto;
+    }
+
+    .topup-box {
+      background: #1e293b;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    }
+
+    .topup-box h3 {
+      margin-bottom: 20px;
+      color: #ff7b00;
+      font-size: 28px;
+    }
+
+    .input-group {
+      margin-bottom: 20px;
+    }
+
+    .input-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    .input-group input,
+    .input-group select {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+    }
+
+    .diamond-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .diamond-card {
+      background: #334155;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.3s;
+      border: 2px solid transparent;
+    }
+
+    .diamond-card:hover {
+      transform: translateY(-5px);
+      border-color: #ff7b00;
+    }
+
+    .diamond-card.active {
+      border-color: #22c55e;
+      background: #14532d;
+    }
+
+    .diamond-card h4 {
+      margin-bottom: 10px;
+      font-size: 22px;
+    }
+
+    .diamond-card p {
+      color: #facc15;
+      font-weight: bold;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #ff7b00, #ff3c00);
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 20px;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+      transform: scale(1.02);
+    }
+
+    .result {
+      margin-top: 25px;
+      background: #0f766e;
+      padding: 15px;
+      border-radius: 10px;
+      display: none;
+    }
+
+    footer {
+      margin-top: 50px;
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: #94a3b8;
+    }
+
+    @media(max-width: 768px) {
+      .hero h2 {
+        font-size: 24px;
+      }
+
+      header h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🔥 Top Up Free Fire 🔥</h1>
+  </header>
+
+  <section class="hero">
+    <h2>Top Up Diamond Free Fire Murah & Cepat</h2>
+  </section>
+
+  <div class="container">
+    <div class="topup-box">
+      <h3>Form Top Up</h3>
+
+      <div class="input-group">
+        <label>ID Free Fire</label>
+        <input type="text" id="playerId" placeholder="Masukkan ID Free Fire">
+      </div>
+
+      <div class="input-group">
+        <label>Nickname</label>
+        <input type="text" id="nickname" placeholder="Masukkan Nickname">
+      </div>
+
+      <div class="input-group">
+        <label>Metode Pembayaran</label>
+        <select id="payment">
+          <option value="DANA">DANA</option>
+          <option value="OVO">OVO</option>
+          <option value="GoPay">GoPay</option>
+          <option value="ShopeePay">ShopeePay</option>
+          <option value="QRIS">QRIS</option>
+        </select>
+      </div>
+
+      <h3>Pilih Diamond</h3>
+
+      <div class="diamond-list">
+        <div class="diamond-card" data-name="70 Diamond" data-price="10000">
+          <h4>70 Diamond</h4>
+          <p>Rp10.000</p>
+        </div>
+
+        <div class="diamond-card" data-name="140 Diamond" data-price="20000">
+          <h4>140 Diamond</h4>
+          <p>Rp20.000</p>
+        </div>
+
+        <div class="diamond-card" data-name="355 Diamond" data-price="50000">
+          <h4>355 Diamond</h4>
+          <p>Rp50.000</p>
+        </div>
+
+        <div class="diamond-card" data-name="720 Diamond" data-price="100000">
+          <h4>720 Diamond</h4>
+          <p>Rp100.000</p>
+        </div>
+      </div>
+
+      <button class="btn" onclick="submitTopup()">Top Up Sekarang</button>
+
+      <div class="result" id="resultBox"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Top Up Free Fire | Dibuat dengan HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script>
+    let selectedDiamond = null;
+    let selectedPrice = null;
+
+    const cards = document.querySelectorAll('.diamond-card');
+
+    cards.forEach(card => {
+      card.addEventListener('click', () => {
+        cards.forEach(c => c.classList.remove('active'));
+        card.classList.add('active');
+
+        selectedDiamond = card.dataset.name;
+        selectedPrice = card.dataset.price;
+      });
+    });
+
+    function submitTopup() {
+      const playerId = document.getElementById('playerId').value;
+      const nickname = document.getElementById('nickname').value;
+      const payment = document.getElementById('payment').value;
+      const resultBox = document.getElementById('resultBox');
+
+      if(playerId === '' || nickname === '' || !selectedDiamond) {
+        alert('Harap lengkapi semua data dan pilih diamond!');
+        return;
+      }
+
+      resultBox.style.display = 'block';
+      resultBox.innerHTML = `
+        <h3>✅ Top Up Berhasil</h3>
+        <p><strong>ID:</strong> ${playerId}</p>
+        <p><strong>Nickname:</strong> ${nickname}</p>
+        <p><strong>Paket:</strong> ${selectedDiamond}</p>
+        <p><strong>Harga:</strong> Rp${parseInt(selectedPrice).toLocaleString()}</p>
+        <p><strong>Pembayaran:</strong> ${payment}</p>
+      `;
+    }
+  </script>
 
 </body>
-</html>h
+</html>
